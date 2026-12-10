@@ -1,5 +1,5 @@
 {% set name = "prefect" %}
-{% set version = "3.9.3" %}
+{% set version = "3.9.7" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 62a91fa1254ab0e4f88bb276e80dc65c66bdddf624620ebbb3241eb59c56143a
+  sha256: f11fb353069b876413570cee96386186ed04cf9fcee82c8211b134ec7b02ba93
 
 build:
   noarch: python
